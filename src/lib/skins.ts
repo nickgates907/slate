@@ -26,6 +26,7 @@ export const SKINS: Record<string, Skin> = {
   sapphire: { id: 'sapphire', name: 'Slate Sapphire', accent: '59 130 246', accentHover: '37 99 235', accentStrong: '29 78 216', fg: '255 255 255', premium: true, price: '$2.99' },
   maroon: { id: 'maroon', name: 'Slate Maroon', accent: '80 0 0', accentHover: '61 0 0', accentStrong: '43 0 0', fg: '255 255 255', premium: true, price: '$2.99' },
   hunter: { id: 'hunter', name: 'Hunter Green', accent: '53 94 59', accentHover: '42 74 47', accentStrong: '31 55 35', fg: '255 255 255', premium: true, price: '$2.99' },
+  'molten-copper': { id: 'molten-copper', name: 'Molten Copper', accent: '184 115 51', accentHover: '158 98 43', accentStrong: '128 79 35', fg: '10 14 20', premium: true, price: '$2.99' },
   rainbow: {
     id: 'rainbow', name: 'Rainbow', accent: '168 85 247', accentHover: '147 51 234', accentStrong: '126 34 206', fg: '255 255 255', premium: true, price: '$2.99',
     gradient: 'linear-gradient(90deg, #ff0040 0%, #ff8c00 20%, #ffee00 40%, #00c853 60%, #2979ff 80%, #aa00ff 100%)',
